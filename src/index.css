@@ -1,0 +1,10 @@
+/* 1. Import the font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* 2. Your original Tailwind setup */
+@import "tailwindcss";
+
+/* 3. Force the app body to use the new font */
+body {
+  font-family: 'Poppins', sans-serif;
+}
